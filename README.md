@@ -11,7 +11,7 @@
 
 **Rather skip GitHub Pages?** The same kind of site works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Guide Site template](https://github.com/hibbitts-design/docsify-this-guide-site). Choose this kit when you want your own web address and full control of styling; a site started with Docsify-This moves to it as it is.
 
-**Want your own sections first?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) lays out a new guide or textbook with your own title, sections and pages, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
+**Want your own sections first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new guide or textbook with your own title, sections and pages, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
@@ -233,6 +233,8 @@ Please note a page must have a series of Headings (#, ##, ###) for the Table of 
 **Markdown**  
 [Markdown Here Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)  
 [Markdown Guide](https://www.markdownguide.org/)  
+
+Drafting with help from a generative AI tool? Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before adding it to a page's `.md` file in the `docs` folder.
 
 💡 Content Display Tips and Techniques
 ---
