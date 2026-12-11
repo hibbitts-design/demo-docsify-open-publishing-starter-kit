@@ -48,8 +48,8 @@
   <div id="app"></div>
   <script>
     // Enter the URL of your own GitHub or Codeberg repository in between the two quotes below
-    // (this demo links each page to its raw Markdown file instead)
-    var gitLinkRepoURL = 'https://raw.githubusercontent.com/hibbitts-design/demo-docsify-open-publishing-starter-kit';
+    // (this demo links each page to its Markdown as plain text instead, with editThisPageLinkTo below)
+    var gitLinkRepoURL = 'https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit';
 
     // Choose where the Edit this Page link appears, either 'top' or 'bottom'
     var editThisPageLinkPosition = 'bottom';
@@ -57,6 +57,9 @@
     // Customize the text for your Edit this Page link between the two quotes below
     // Put the link text in [ ] and use \n to start a new line, such as ---\n for a horizontal rule or <br />\n for extra space
     var editThisPageLinkText = 'View as Markdown';
+
+    // What the Edit this Page link opens: 'edit' (the page's file, ready to edit) or 'markdown' (its plain text)
+    var editThisPageLinkTo = 'markdown';
 
     // Set standalone to true to permanently hide the Sidebar and Navbar
     var standalone = false;
@@ -302,7 +305,26 @@
                 .replace('raw.githubusercontent.com', 'github.com')
                 .replace(/\/master/, '/blob/master')
             } else {
-              url = gitLinkRepoURL + '/main/docs/' + vm.route.file
+              // The page's file in the repository, as Docsify-This's edit-link does it for GitHub and Codeberg:
+              // GitHub (or github.dev): https://github.com/owner/repo/blob/main/docs/page.md
+              // Codeberg: https://codeberg.org/owner/repo/src/branch/main/docs/page.md
+              var repoURL = gitLinkRepoURL.replace(/\/+$/, ''); // no trailing /
+              var isCodeberg = repoURL.includes('codeberg.org');
+              if (isCodeberg) {
+                url = repoURL + '/src/branch/main/docs/' + vm.route.file
+              } else {
+                url = repoURL + '/blob/main/docs/' + vm.route.file
+              }
+              // The page's Markdown as plain text, such as https://raw.githubusercontent.com/owner/repo/main/docs/page.md
+              if (editThisPageLinkTo === 'markdown') {
+                if (isCodeberg) {
+                  url = repoURL + '/raw/branch/main/docs/' + vm.route.file
+                } else {
+                  var rawURL = repoURL.replace('https://github.com/', 'https://raw.githubusercontent.com/')
+                  rawURL = rawURL.replace('https://github.dev/', 'https://raw.githubusercontent.com/')
+                  url = rawURL + '/main/docs/' + vm.route.file
+                }
+              }
             }
             // Each line of editThisPageLinkText becomes its own paragraph, and the text in [ ] becomes the link
             // If there are no [ ], the last line becomes the link
