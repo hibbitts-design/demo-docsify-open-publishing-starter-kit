@@ -72,16 +72,16 @@ Blogging alongside your guide, and knowing when to move to Helios Open Reader.
 
 This guide covers the foundational ideas, practical tools, and real-world examples you need to get started with open educational resources (OER) and open course design.
 
-<form action="https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/generate" target="_blank">
-  <input type="submit" value="Use this Template on GitHub" style="cursor: pointer;margin-top:12px;padding:6px;width:250px;background-color:var(--color-bg);border:1px solid var(--link-color);border-radius:.25rem;color:var(--link-color);display:inline-block;font-family:inherit;text-align:center;text-decoration:none;font-size:16px;-webkit-text-size-adjust:none;mso-hide:all;" />
-</form>
-
-or [create your own with Docsify Site Starter →](https://docsify-site-starter.hibbittsdesign.org/#kind=guide&site=kit)
-
 **Project Info**
 
 - [GitHub Repository](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/)
 - [ReadMe](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/blob/main/README.md)
+
+<form action="https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/generate" target="_blank">
+  <input type="submit" value="Use this Template on GitHub" class="template-button" />
+</form>
+
+or [create your own with Docsify Site Starter →](https://docsify-site-starter.hibbittsdesign.org/#kind=guide&site=kit)
 
 <!-- Hides the sidebar on this page -->
 <style>aside.sidebar, button.sidebar-toggle { display: none !important; } section.content { left: 0 !important; transition: none !important; }</style>
