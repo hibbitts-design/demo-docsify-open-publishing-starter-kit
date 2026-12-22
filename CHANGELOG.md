@@ -1,5 +1,17 @@
 # Changelog
 
+## [v2.3.20](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.20)
+### 12/22/2026
+
+**New:**
+* Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
+
+## [v2.3.19](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.19)
+### 12/22/2026
+
+**Bugfix:**
+* With a cover page and no navbar, Get started goes right to the first heading
+
 ## [v2.3.18](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.18)
 ### 12/21/2026
 
